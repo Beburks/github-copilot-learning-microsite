@@ -8,6 +8,8 @@
   <style>
     :root { --l1: #1a7f37; --l2: #0969da; --l3: #8250df; --l4: #bc4c00; }
     .c1 { --c: var(--l1); } .c2 { --c: var(--l2); } .c3 { --c: var(--l3); } .c4 { --c: var(--l4); }
+    .site-disclaimer { border-bottom: 1px solid var(--gh-border); }
+    .site-disclaimer p { margin-block: 0; padding-block: .75rem; }
     .hero { padding: 3rem 0 2rem; }
     .hero h1 { font-size: clamp(2rem, 4vw, 3rem); }
     .journey-figure { margin: 1.5rem 0 0; }
@@ -41,6 +43,10 @@
       </nav>
     </div>
   </header>
+
+  <aside class="site-disclaimer section--soft" aria-label="Site disclaimer">
+    <p class="container">This is a site mockup and is intended to be used as an illustrative example of a central landing page that a customer can build inside their own ecosystem. This site should not be used as its own content landing page.</p>
+  </aside>
 
   <main>
     <section class="hero">
